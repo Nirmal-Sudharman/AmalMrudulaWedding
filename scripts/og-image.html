@@ -1,0 +1,98 @@
+<!doctype html>
+<!--
+  Source for public/og-image.jpg (the WhatsApp / social preview).
+  Regenerate after editing:  sh scripts/generate-og.sh
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;1,400&family=Pinyon+Script&display=block" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    position: relative;
+    color: #e6cf98;
+    background-color: #4f0e18;
+    background-image:
+      radial-gradient(120% 110% at 50% 50%, transparent 45%, rgba(20,2,6,.65) 100%),
+      radial-gradient(45% 60% at 50% 48%, rgba(201,164,92,.14), transparent 70%),
+      repeating-linear-gradient(90deg, transparent 0 38px, rgba(201,164,92,.08) 38px 39px, transparent 39px 42px, rgba(201,164,92,.08) 42px 43px, transparent 43px 80px),
+      repeating-linear-gradient(0deg, transparent 0 38px, rgba(201,164,92,.08) 38px 39px, transparent 39px 42px, rgba(201,164,92,.08) 42px 43px, transparent 43px 80px);
+  }
+  .band { position: absolute; left: 0; right: 0; height: 24px;
+    background: url('../public/ornaments/kasavu-h.svg') repeat-x 0 0 / auto 100%; }
+  .band.top { top: 14px; }
+  .band.bottom { bottom: 14px; transform: scaleY(-1); }
+  .frame { position: absolute; inset: 58px 36px; border: 1px solid rgba(217,187,123,.5); }
+  .frame::before { content: ''; position: absolute; inset: 6px; border: 1px solid rgba(217,187,123,.25); }
+  .corner { position: absolute; width: 92px; height: 92px; color: #d9bb7b; margin: -1px; }
+  .tl { top: 0; left: 0 } .tr { top: 0; right: 0; transform: scaleX(-1) }
+  .bl { bottom: 0; left: 0; transform: scaleY(-1) } .br { bottom: 0; right: 0; transform: scale(-1,-1) }
+  .arch { position: absolute; left: 50%; top: 82px; bottom: 82px; width: 470px; transform: translateX(-50%);
+    border: 1px solid rgba(217,187,123,.3); border-radius: 999px 999px 8px 8px; }
+  .content { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding-top: 18px; }
+  .emblem { width: 104px; height: 104px; color: #e6cf98; }
+  .kicker { margin-top: 14px; font: 500 15px 'Cinzel', serif; letter-spacing: .32em; text-transform: uppercase; color: #e6cf98; }
+  .names { margin-top: 2px; font: 400 104px/1.15 'Pinyon Script', cursive; padding: 0 .2em;
+    background: linear-gradient(176deg, #f6e8c0 15%, #dcbd7c 55%, #b88f48 95%);
+    -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .amp { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: .5em; padding: 0 .3em 0 .22em; }
+  .divider { display: flex; align-items: center; gap: 14px; width: 360px; margin-top: 4px; color: #c9a45c; }
+  .divider i { flex: 1; height: 1px; background: linear-gradient(90deg, transparent, currentColor); }
+  .divider i:last-child { background: linear-gradient(90deg, currentColor, transparent); }
+  .date { margin-top: 16px; font: 500 24px 'Cinzel', serif; letter-spacing: .2em; text-transform: uppercase; color: #f1e2b8; }
+  .place { margin-top: 6px; font: italic 400 23px 'Cormorant Garamond', serif; color: rgba(241,226,184,.8); letter-spacing: .02em; }
+</style>
+</head>
+<body>
+  <div class="band top"></div>
+  <div class="band bottom"></div>
+  <div class="frame">
+    <svg class="corner tl" viewBox="0 0 100 100"><use href="#corner"/></svg>
+    <svg class="corner tr" viewBox="0 0 100 100"><use href="#corner"/></svg>
+    <svg class="corner bl" viewBox="0 0 100 100"><use href="#corner"/></svg>
+    <svg class="corner br" viewBox="0 0 100 100"><use href="#corner"/></svg>
+  </div>
+  <div class="arch"></div>
+
+  <div class="content">
+    <svg class="emblem" viewBox="-100 -100 200 200" id="emblem"></svg>
+    <p class="kicker">Together with their families</p>
+    <p class="names">Amal<span class="amp">&amp;</span>Mrudula</p>
+    <div class="divider"><i></i>
+      <svg viewBox="0 0 96 24" width="84" height="21"><g fill="currentColor"><circle cx="5" cy="12" r="1.4"/><path d="M17 12 l4 -4 l4 4 l-4 4 Z"/><path d="M48 2 C 52.5 7 52.5 14 48 22 C 43.5 14 43.5 7 48 2 Z"/><path d="M48 22 C 41 20.5 36.5 15.5 35 9.5 C 40.5 10.5 45 15 48 22 Z" opacity=".75"/><path d="M48 22 C 55 20.5 59.5 15.5 61 9.5 C 55.5 10.5 51 15 48 22 Z" opacity=".75"/><path d="M71 12 l4 -4 l4 4 l-4 4 Z"/><circle cx="91" cy="12" r="1.4"/></g></svg>
+    <i></i></div>
+    <p class="date">Sunday · 13 December 2026</p>
+    <p class="place">Kannur, Kerala</p>
+  </div>
+
+  <svg width="0" height="0" style="position:absolute">
+    <defs>
+      <g id="corner" fill="none" stroke="currentColor" stroke-linecap="round">
+        <path d="M3 97 V3 H97" stroke-width="1.1"/>
+        <path d="M9 64 V9 H64" stroke-width=".6" opacity=".8"/>
+        <path transform="translate(9 9) rotate(-78)" d="M0 7 C 6.5 13 7.5 23 0 33 C -7.5 23 -6.5 13 0 7 Z" stroke-width=".9"/>
+        <path transform="translate(9 9) rotate(-45)" d="M0 7 C 6.5 13 7.5 23 0 33 C -7.5 23 -6.5 13 0 7 Z" stroke-width=".9"/>
+        <path transform="translate(9 9) rotate(-12)" d="M0 7 C 6.5 13 7.5 23 0 33 C -7.5 23 -6.5 13 0 7 Z" stroke-width=".9"/>
+        <path d="M30 52 C 40 58 52 54 54 44 C 55 38 49 35 46 40" stroke-width=".8"/>
+        <path d="M52 30 C 58 40 54 52 44 54 C 38 55 35 49 40 46" stroke-width=".8"/>
+        <g fill="currentColor" stroke="none"><circle cx="72" cy="9" r="1.6"/><circle cx="80" cy="9" r="1.1"/><circle cx="87" cy="9" r=".7"/><circle cx="9" cy="72" r="1.6"/><circle cx="9" cy="80" r="1.1"/><circle cx="9" cy="87" r=".7"/><path d="M58 58 l3.5 -3.5 l3.5 3.5 l-3.5 3.5 Z"/></g>
+      </g>
+    </defs>
+  </svg>
+
+  <script>
+    // Build the lotus-and-lamp emblem (same geometry as components/Ornaments.jsx)
+    const s = document.getElementById('emblem');
+    let h = '<g fill="none" stroke="currentColor"><circle r="95" stroke-width=".9"/><circle r="89" stroke-width=".5" opacity=".7"/>';
+    for (let a = 0; a < 360; a += 30) h += `<g transform="rotate(${a})"><path d="M0 -40 C 11 -50 13 -63 0 -77 C -13 -63 -11 -50 0 -40 Z" stroke-width="1.3"/><path d="M0 -47 L0 -69" stroke-width=".7" opacity=".65"/></g>`;
+    h += '<circle r="36" stroke-width="1.3"/><circle r="31" stroke-width=".6" opacity=".7"/></g><g fill="currentColor">';
+    for (let a = 0; a < 360; a += 7.5) h += `<circle r="1.4" cy="-83" transform="rotate(${a})"/>`;
+    for (let a = 15; a < 375; a += 30) h += `<path transform="rotate(${a})" d="M0 -41 C 6 -47 7 -55 0 -64 C -7 -55 -6 -47 0 -41 Z" opacity=".4"/>`;
+    h += '<path d="M0 -25 C 7.5 -15 9.5 -6 0 2.5 C -9.5 -6 -7.5 -15 0 -25 Z"/><path d="M0 2.5 L0 6" stroke="currentColor"/><path d="M-16 7 Q 0 21 16 7 L 13 6 Q 0 14 -13 6 Z"/><path d="M-2.5 14 L2.5 14 L4.5 23 L-4.5 23 Z"/><path d="M-11 25.5 Q 0 21.5 11 25.5 L 11 27.5 L -11 27.5 Z"/></g>';
+    s.innerHTML = h;
+  </script>
+</body>
+</html>
